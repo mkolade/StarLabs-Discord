@@ -5,6 +5,8 @@ import asyncio
 from process import start
 
 
+import utils.transport
+import utils.session
 async def main():
     configuration()
     await start()
